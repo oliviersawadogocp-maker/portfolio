@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olivier Sawadogo | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased dark:bg-gray-900 dark:text-gray-100 transition-colors duration-300">
+
+      <!-- BARRE DE NAVIGATION -->
+    <nav class="fixed top-0 left-0 w-full bg-white/80 dark:bg-gray-900/80 backdrop-blur-md z-50 border-b border-gray-200 dark:border-gray-800">
+        <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="#" class="font-bold text-lg tracking-tight hover:text-blue-600 dark:hover:text-blue-400 transition">Olivier Sawadogo</a>
+            <div class="flex items-center space-x-6">
+                <a href="#about" class="text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 transition">À Propos</a>
+                <a href="#skills" class="text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 transition">Compétences</a>
+                <a href="#projects" class="text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 transition">Projets</a>
+                <a href="#contact" class="text-sm font-medium hover:text-blue-600 dark:hover:text-blue-400 transition">Contact</a>
+                <button id="theme-toggle" class="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:ring-2 hover:ring-gray-300 dark:hover:ring-gray-700 transition">
+                    <span id="theme-toggle-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+     <!-- SECTION ACCUEIL (HERO) -->
+    <section class="min-h-screen flex items-center justify-center pt-20 px-4">
+        <div class="max-w-3xl text-center">
+            <div class="mb-6">
+                <img src="photo.png" alt="Olivier Sawadogo" class="w-32 h-32 rounded-full mx-auto border-4 border-blue-500 shadow-xl object-cover hover:scale-105 transition-transform duration-300">
+            </div>
+            
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-4 bg-gradient-to-r from-blue-600 to-indigo-500 bg-clip-text text-transparent dark:from-blue-400 dark:to-indigo-300">
+                Olivier Sawadogo
+            </h1>
+            <p class="text-xl sm:text-2xl font-semibold text-gray-700 dark:text-gray-300 mb-4">
+                Développeur Logiciel Junior
+            </p>
+            <p class="text-base text-gray-500 dark:text-gray-400 max-w-xl mx-auto mb-8 leading-relaxed">
+                Je conçois des solutions modernes, de l'intégration d'API intelligentes à la mise en place d'infrastructures solides.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#projects" class="w-full sm:w-auto px-6 py-3 text-center bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 shadow-lg shadow-blue-500/20 transition-all duration-200">
+                    Voir mes projets
+                </a>
+                <a href="#contact" class="w-full sm:w-auto px-6 py-3 text-center bg-gray-200 text-gray-800 font-medium rounded-lg hover:bg-gray-300 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700 transition-all duration-200">
+                    Me contacter
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION À PROPOS -->
+    <section id="about" class="py-20 px-4 bg-white dark:bg-gray-950 scroll-mt-16">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-2xl font-bold mb-6 border-b-4 border-blue-500 w-fit pb-1 rounded">À Propos</h2>
+            <div class="space-y-4 text-gray-600 dark:text-gray-400 leading-relaxed text-base">
+                <p>
+                    Actuellement en dernière année de licence en génie logiciel, je suis un développeur passionné par la conception d'applications innovantes et la résolution de problèmes techniques complexes.
+                </p>
+                <p>
+                    Mon profil est à la croisée de plusieurs mondes : je possède une solide base en développement logiciel (Python, Java, architectures web, intégration d'API) et un fort attrait pour la téléinformatique et l'administration réseau. J'aime comprendre comment les systèmes communiquent entre eux, de la simple ligne de code jusqu'au routage des données.
+                </p>
+                <p>
+                    Récemment, lors d'un stage pratique chez JED Digital Solutions, j'ai conçu des solutions concrètes pour le monde professionnel, notamment en développant un agent conversationnel basé sur l'IA pour automatiser le support client.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION COMPÉTENCES -->
+    <section id="skills" class="py-20 px-4 scroll-mt-16">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-2xl font-bold mb-8 border-b-4 border-blue-500 w-fit pb-1 rounded">Compétences</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-6 bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 hover:shadow-md hover:border-blue-400 dark:hover:border-blue-500 transition-all duration-300">
+                    <h3 class="font-bold text-lg mb-3 text-blue-600 dark:text-blue-400 flex items-center">
+                        <span class="mr-2">💻</span> Développement & IA
+                    </h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                        Java, Python, JavaScript (ES6), HTML5, CSS3, Groq API, Programmation Orientée Objet (POO), Architecture CRUD.
+                    </p>
+                </div>
+                <div class="p-6 bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 hover:shadow-md hover:border-blue-400 dark:hover:border-blue-500 transition-all duration-300">
+                    <h3 class="font-bold text-lg mb-3 text-blue-600 dark:text-blue-400 flex items-center">
+                        <span class="mr-2">🌐</span> Réseaux & DevOps
+                    </h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                        Cisco Systems, Architecture VLAN, ACLs, Routage IP, Git/GitHub, Déploiement Cloud (Railway).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION PROJETS -->
+    <section id="projects" class="py-20 px-4 bg-white dark:bg-gray-950 scroll-mt-16">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-2xl font-bold mb-8 border-b-4 border-blue-500 w-fit pb-1 rounded">Projets Phares</h2>
+            <div class="space-y-8">
+                
+                <div class="group p-[1px] bg-gradient-to-r from-blue-500 to-indigo-500 rounded-xl shadow-sm hover:shadow-xl hover:scale-[1.01] transition-all duration-300">
+                    <div class="p-6 bg-gray-50 dark:bg-gray-900 rounded-xl">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-bold group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">AI Customer Support Agent</h3>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-300">Génie Logiciel</span>
+                        </div>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4 leading-relaxed">
+                            Conception et déploiement d'un agent conversationnel intelligent automatisant le support client de premier niveau. Intégration de l'API Groq en Python et création d'un widget de chat web personnalisé.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4 text-xs font-mono font-medium text-blue-600 dark:text-blue-400">
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#Python</span>
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#Groq-API</span>
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#Railway</span>
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#CSS-Widget</span>
+                        </div>
+                        <a href="https://github.com/oliviersawadogocp-maker" target="_blank" class="text-sm font-semibold text-blue-600 dark:text-blue-400 hover:underline inline-flex items-center">
+                            Voir le code GitHub <span class="ml-1 group-hover:translate-x-1 transition-transform">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="group p-[1px] bg-gradient-to-r from-orange-500 to-red-500 rounded-xl shadow-sm hover:shadow-xl hover:scale-[1.01] transition-all duration-300">
+                    <div class="p-6 bg-gray-50 dark:bg-gray-900 rounded-xl">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-bold group-hover:text-orange-600 dark:group-hover:text-orange-400 transition-colors">Système de Gestion de Bibliothèque</h3>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-orange-100 text-orange-800 dark:bg-orange-900/40 dark:text-orange-300">Génie Logiciel</span>
+                        </div>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4 leading-relaxed">
+                            Application de bureau robuste appliquant rigoureusement les concepts de programmation orientée objet (POO) pour la gestion d'inventaire de livres, le suivi des emprunts et l'administration des utilisateurs.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4 text-xs font-mono font-medium text-orange-600 dark:text-orange-400">
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#Java</span>
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#POO</span>
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#Algorithmie</span>
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#Clean-Code</span>
+                        </div>
+                        <a href="https://github.com/oliviersawadogocp-maker/gestion-bibliotheque-java" target="_blank" class="text-sm font-semibold text-orange-600 dark:text-orange-400 hover:underline inline-flex items-center">
+                            Voir le code Java <span class="ml-1 group-hover:translate-x-1 transition-transform">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="group p-[1px] bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl shadow-sm hover:shadow-xl hover:scale-[1.01] transition-all duration-300">
+                    <div class="p-6 bg-gray-50 dark:bg-gray-900 rounded-xl">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-bold group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors">Application de Gestion Financière</h3>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300">Génie Logiciel</span>
+                        </div>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4 leading-relaxed">
+                            Développement d'une solution applicative dédiée au suivi des flux financiers, budgets et transactions. Traitement rigoureux des données numériques et conception d'une interface d'analyse claire pour l'utilisateur.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4 text-xs font-mono font-medium text-purple-600 dark:text-purple-400">
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#Backend : Laravel (API REST sécurisée)</span>
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#Frontend : React.js</span>
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#CRUD</span>
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#Base de données : MySQL Outils : Vite, Composer, NPM</span>
+                        </div>
+                        <a href="https://github.com/oliviersawadogocp-maker/app_gestion_financiere" target="_blank" class="text-sm font-semibold text-purple-600 dark:text-purple-400 hover:underline inline-flex items-center">
+                            Voir le dépôt de l'application <span class="ml-1 group-hover:translate-x-1 transition-transform">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="group p-[1px] bg-gradient-to-r from-teal-500 to-blue-500 rounded-xl shadow-sm hover:shadow-xl hover:scale-[1.01] transition-all duration-300">
+                    <div class="p-6 bg-gray-50 dark:bg-gray-900 rounded-xl">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-bold group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">Enterprise Network Security</h3>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300">Téléinformatique</span>
+                        </div>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4 leading-relaxed">
+                            Modélisation et sécurisation complète d'une infrastructure réseau d'entreprise. Implémentation du routage inter-VLAN et filtrage strict des paquets via des listes de contrôle d'accès (ACLs) avec masques génériques.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4 text-xs font-mono font-medium text-teal-600 dark:text-teal-400">
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#Cisco</span>
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#VLANs</span>
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#ACLs</span>
+                            <span class="bg-white dark:bg-gray-800 px-2 py-1 rounded border border-gray-200 dark:border-gray-700">#Routage-IP</span>
+                        </div>
+                        <a href="https://github.com/oliviersawadogocp-maker" target="_blank" class="text-sm font-semibold text-teal-600 dark:text-teal-400 hover:underline inline-flex items-center">
+                            Détails de l'architecture <span class="ml-1 group-hover:translate-x-1 transition-transform">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section id="contact" class="py-20 px-4 scroll-mt-16">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-2xl font-bold mb-4">Travaillons ensemble</h2>
+            <p class="text-gray-600 dark:text-gray-400 max-w-md mx-auto mb-8 text-sm sm:text-base">
+                Je suis actuellement à la recherche d'opportunités pour lancer ma carrière d'ingénieur logiciel.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="mailto:sawadogoolivier.prof@gmail.com" class="px-6 py-3 w-full sm:w-auto bg-gray-900 text-white font-medium rounded-lg hover:bg-gray-800 dark:bg-white dark:text-gray-900 dark:hover:bg-gray-100 shadow-md transition text-center">
+                    Me contacter par Email
+                </a>
+                <a href="https://github.com/oliviersawadogocp-maker" target="_blank" class="px-6 py-3 w-full sm:w-auto border border-gray-300 dark:border-gray-700 font-medium rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition text-center">
+                    Mon profil GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIED DE PAGE -->
+    <footer class="py-8 border-t border-gray-200 dark:border-gray-800 text-center text-xs text-gray-500">
+        <p>&copy; 2026 Olivier Sawadogo.</p>
+    </footer>
+
+    <!-- LOGIQUE JAVASCRIPT ET MODE SOMBRE -->
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-toggle-icon');
+
+        function applyTheme(isDark) {
+            if (isDark) {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+                themeIcon.textContent = '☀️';
+            } else {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+                themeIcon.textContent = '🌙';
+            }
+        }
+
+        // Détection initiale
+        const savedTheme = localStorage.getItem('theme');
+        const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        
+        applyTheme(savedTheme === 'dark' || (!savedTheme && systemPrefersDark));
+
+        // Gestion du clic
+        themeToggle.addEventListener('click', () => {
+            const isDark = document.documentElement.classList.contains('dark');
+            applyTheme(!isDark);
+        });
+    </script>
+</body>
+</html>
